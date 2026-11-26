@@ -55,7 +55,7 @@ main {
 
 header {
     background: rgba(8, 9, 11, .96);
-    border-bottom: 1px solid #26272c;
+    border-bottom: 2px solid #26272c;
 }
 
 .barradnav {
@@ -134,34 +134,20 @@ header {
 /* banner principal*/
 
 .banner-principal {
-    position: relative;
-    min-height: 610px;
-    display: grid;
-    grid-template-columns: 1fr .92fr;
-    align-items: center;
-    gap: 46px;
-    padding-block: 58px;
     overflow: hidden;
-    justify-items: center;
-}
-
-.banner-principal::before {
-    content: "";
-    position: absolute;
-    width: 420px;
-    height: 420px;
-    left: -230px;
-    top: 60px;
-    border-radius: 50%;
-    background: var(--roxo-escuro);
-    filter: blur(180px);
-    opacity: .35;
-    pointer-events: none;
+    align-items: center;
+    position: relative;
 }
 
 .banner-texto {
-    position: relative;
-    z-index: 1;
+    position: absolute;
+    z-index: 10;
+    text-shadow: 1px 1px 5px black;
+
+    top: 50%;
+    left: 50px;
+    transform: translateY(-50%);
+
 }
 
 .banner-mini-titulo {
@@ -191,7 +177,6 @@ header {
 .banner-principal p {
     max-width: 490px;
     margin-bottom: 28px;
-    color: #b9bac1;
     font-size: 1rem;
 }
 
@@ -201,7 +186,7 @@ header {
     gap: 12px;
 }
 
-.banner-foto {
+.banner-video {
     position: relative;
 }
 
@@ -213,12 +198,12 @@ header {
     z-index: -1;
 }
 
-.banner-foto img {
+.banner-video video {
     width: 100%;
-    height: 490px;
+    height: 90vh;
     object-fit: cover;
     object-position: center;
-    filter: saturate(.88);
+    margin-bottom: 20px;
 }
 
 .banner-botao {
@@ -228,26 +213,13 @@ header {
     font-weight: bold;
     text-transform: uppercase;
     border: 1px solid transparent;
+    box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.507);
 }
 
 .banner-botao:hover {
-    color: var(--roxo);
     background-color: transparent;
     border: 1px solid var(--roxo);
     transition: .5s ease;
-}
-
-.banner-b-secundario {
-    background-color: transparent;
-    border: 1px solid var(--roxo);
-    color: var(--roxo);
-}
-
-.banner-b-secundario:hover {
-    background-color: var(--roxo);
-    color: var(--branco);
-    transition: .5s ease;
-
 }
 
 /* faixa que se move */
@@ -395,13 +367,13 @@ header {
     gap: 36px;
     margin-bottom: 80px;
     padding: 28px;
-    background: #13141a;
+    background-color: var(--preto-2);
 }
 
 .banner-drop img {
-
-    height: 100%;
+    height: 90%;
     object-fit: cover;
+    border-radius: 20px;
 }
 
 .banner-drop h2 {
@@ -603,7 +575,7 @@ footer {
         min-height: auto;
         grid-template-columns: 1fr;
         gap: 35px;
-        padding: 55px 6%;
+        margin-bottom: 10px;
         text-align: center;
     }
 
@@ -624,19 +596,8 @@ footer {
         justify-content: center;
     }
 
-    .banner-foto {
-        width: 90%;
-        max-width: 400px;
-    }
-
-    .banner-foto img {
-        height: 100%;
-        grid-row: 1;
-
-    }
-
-    .banner-texto {
-        grid-row: 2;
+    .banner-video {
+        max-width: 100%;
     }
 
     /* FAIXA ANIMADA */
@@ -783,10 +744,7 @@ footer {
     }
 
     /* BANNER PRINCIPAL */
-    .banner-principal {
-        padding: 40px 5%;
-        gap: 25px;
-    }
+
 
     .banner-principal h1 {
         font-size: 3.3rem;
@@ -796,9 +754,12 @@ footer {
         font-size: 13px;
     }
 
-    .banner-acoes {
-        flex-direction: column;
-        align-items: stretch;
+    .banner-video video {
+        max-width: 100%;
+    }
+
+    .banner-texto {
+        left: 0%;
     }
 
     .banner-botao {
@@ -806,11 +767,7 @@ footer {
         padding: 11px;
     }
 
-    .banner-foto {
-        width: 95%;
-    }
-
-    .banner-foto img {
+    .banner-video img {
         max-height: 100%;
     }
 
