@@ -794,13 +794,11 @@ footer {
         color: var(--roxo-claro);
         font-family: var(--fonte-titulo);
         font-size: 4rem;
-        font-weight: 900;
-        letter-spacing: 3px;
+        font-weight: bold;
         text-transform: uppercase;
         white-space: nowrap;
-        bottom: 24px;
+        bottom: 80px;
         transform: rotate(-5deg);
-        pointer-events: none;
     }
 
     .faixamove {
