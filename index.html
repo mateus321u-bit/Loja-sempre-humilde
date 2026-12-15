@@ -37,7 +37,7 @@
                 </div>
                 <ul class="menu-lista">
                     <li class="ativo">
-                        <a class="ativo" href="index.html">
+                        <a  href="index.html">
                             <span>Início</span>
                             <span class="meu-mobile-redirecinamneto">
                                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
@@ -48,15 +48,21 @@
                         </a>
                     </li>
                     <li>
-                        <a href="produtos.html">
-                            <span>Produtos</span>
-                            <span class="meu-mobile-redirecinamneto">
+                        <a href="produtos.html" data-menu-produtos="produtos">
+                            <span class="noneHover">Produtos</span>
+                            <span class=" notROXO animacao-seta meu-mobile-redirecinamneto" >
                                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                     stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
                                     <polyline points="9 18 15 12 9 6"></polyline>
                                 </svg>
                             </span>
                         </a>
+                        <ul class="submenu" data-menu-lista="lista">
+                            <li><a href="produtos.html#ball">Dragon Ball</a></li>
+                            <li><a href="produtos.html#anime">One Piece</a></li>
+                            <li><a href="produtos.html#games">Games</a></li>
+                            <li><a href="produtos.html#pop">Pop Culture</a></li>
+                        </ul>
                     </li>
                     <li>
                         <a href="historia.html">
@@ -70,23 +76,25 @@
                         </a>
                     </li>
                 </ul>
-                <div class="faixa02" aria-hidden="true">
-                    <span class="faixamove">SEMPRE HUMILDE✦ SEMPRE HUMILDE ✦ </span>
-                </div>
             </nav>
+            <div>
+                <a class="carrinho" href="#" aria-label="Carrinho" data-carrinho="carrinho">
+                    <span class="carrinho-contador" data-carrinho-contador>0</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 180" width="30" height="30">
+                        <g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"
+                            stroke-linejoin="round">
+                            <path d="M17 22h18l17 91h99l22-68H43" />
+                            <path d="M56 113l-5 17h108" />
+                            <circle cx="69" cy="148" r="8" />
+                            <circle cx="148" cy="148" r="8" />
+                            <path d="M79 65h65M85 85h53" />
+                        </g>
+                    </svg>
+                </a>
+                <div class="aba-carrinho" data-menu-carrinho="carrinho">
 
-            <a class="carrinho" href="#" aria-label="Carrinho">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 180" width="30" height="30">
-                    <g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"
-                        stroke-linejoin="round">
-                        <path d="M17 22h18l17 91h99l22-68H43" />
-                        <path d="M56 113l-5 17h108" />
-                        <circle cx="69" cy="148" r="8" />
-                        <circle cx="148" cy="148" r="8" />
-                        <path d="M79 65h65M85 85h53" />
-                    </g>
-                </svg>
-            </a>
+                </div>
+            </div>
         </div>
     </header>
 
@@ -169,9 +177,9 @@
             </div>
         </section>
     </main>
-<footer>
+    <footer>
         <div class="rodape">
-            
+
             <div class="rodape-topo">
                 <a class="marca" href="index.html">
                     <img src="img/sempre_humilde_vetorial.svg" alt="Sempre Humilde">
@@ -205,14 +213,14 @@
                 </div>
             </div>
 
-            
+
             <div class="rodape-info">
                 <p>© 2026 Sempre Humilde. Vista sua história, carregue sua essência.</p>
             </div>
 
-          
+
             <div class="rodape-pagamentos">
-           
+
                 <div class="selo-pagamento" title="Pix">
                     <svg viewBox="0 0 24 24" width="16" height="16" fill="#32BCAD">
                         <path
@@ -221,7 +229,7 @@
                     <span>PIX</span>
                 </div>
 
-             
+
                 <div class="selo-pagamento" title="Cartão de Crédito e Débito">
                     <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"
                         stroke-linecap="round" stroke-linejoin="round">

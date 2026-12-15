@@ -24,7 +24,7 @@
     max-width: 100%;
     overflow: hidden;
 
-    
+
 }
 
 
@@ -50,7 +50,7 @@
 
 .todos-produtos h2 span {
     color: #a020f0;
-  
+
 }
 
 
@@ -87,24 +87,28 @@
     grid-template-columns: repeat(4, 1fr);
     gap: 25px;
 }
+
 /*categorias*/
 
-.categoria01{
+.categoria01 {
     border-inline-start: 3px solid var(--roxo-escuro);
-   padding-left:20px;
-   margin: 40px 0px;
+    padding-left: 20px;
+    margin: 40px 0px;
 }
-.categoria01:hover{
+
+.categoria01:hover {
     border-inline-start: 5px solid var(--roxo-claro);
     transition: .3s;
 }
-.categoria01 p{
-font-size: .90rem;
-color: var(--roxo);
+
+.categoria01 p {
+    font-size: .90rem;
+    color: var(--roxo);
 }
-.categoria01 h2{
-text-align: left;
-font-family: var(--fonte-titulo);
+
+.categoria01 h2 {
+    text-align: left;
+    font-family: var(--fonte-titulo);
 
 }
 
@@ -136,7 +140,7 @@ font-family: var(--fonte-titulo);
 }
 
 .produto-img img {
-    width:100% ;
+    width: 100%;
     height: 500px;
     object-fit: cover;
     transition: .4s;
@@ -161,7 +165,7 @@ font-family: var(--fonte-titulo);
 .produto-info {
     display: flex;
     flex-direction: column;
-   flex: 1;
+    flex: 1;
     padding: 22px;
 }
 
@@ -172,7 +176,7 @@ font-family: var(--fonte-titulo);
 }
 
 .produto-info h3 {
-       font-family: var(--fonte-titulo);
+    font-family: var(--fonte-titulo);
     font-size: 1.5rem;
     font-weight: 700;
     text-transform: uppercase;
@@ -187,7 +191,7 @@ font-family: var(--fonte-titulo);
 }
 
 .produto-info a {
-       border: 1px solid var(--cinza);
+    border: 1px solid var(--cinza);
     text-align: center;
     padding: 10px;
     font-size: .9rem;
@@ -197,13 +201,47 @@ font-family: var(--fonte-titulo);
 
 
 .produto-info a:hover {
-  background-color: var(--roxo);
+    background-color: var(--roxo);
     border: 1px solid transparent;
     transition: 0.5s;
 }
 
+.tamanhos {
+    display: flex;
+    gap: 8px;
+    margin: 10px 0;
+}
 
+.card-tamanho {
+    font-family: var(--fonte-texto);
+    font-size: 1rem;
+    padding: 5px 10px 5px 10px;
+    background-color: #111113;
+    border: 1px solid var(--branco);
+    color: var(--roxo-escuro);
+}
 
+.card-tamanho:hover {
+    background-color: var(--roxo-claro);
+    color: var(--branco);
+    transition: 0.3s;
+}
+
+.btn-comprar{
+ background-color: var(--preto-2);
+ color: var(--roxo-escuro);
+ padding: 10px;
+ font-size: .85rem;
+ font-family: var(--fonte-texto);
+ text-transform: uppercase;
+ border: 1px solid var(--branco);
+}
+
+.btn-comprar:hover{
+    background-color: var(--roxo-claro);
+    color: var(--branco);
+    transition: .3s;
+}
 /*
     600PX
  */
@@ -291,12 +329,14 @@ font-family: var(--fonte-titulo);
         padding: 9px 5px;
         font-size: 12px;
     }
-    .produto-img img{
+
+    .produto-img img {
         height: 100%;
-       
+
     }
 
 }
+
 /*
    TELAS ATÉ 400PX
  */
@@ -367,6 +407,10 @@ font-family: var(--fonte-titulo);
         left: 8px;
         padding: 5px 8px;
         font-size: 9px;
+    }
+
+    .btn-comprar{
+        font-size: rem;
     }
 
 }

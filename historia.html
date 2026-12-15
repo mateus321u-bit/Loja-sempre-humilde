@@ -10,83 +10,92 @@
 </head>
 
 <body>
-    <header>
-    <div class="barradnav">
-        <a class="marca" href="index.html">
-            <img src="img/sempre_humilde_vetorial.svg" alt="Logo Sempre Humilde">
-        </a>
-        <button class="hamburger" data-hamburger="hamburger" aria-label="Abrir menu">
-            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none"
-                stroke="white" stroke-width="2" stroke-linecap="round">
-                <path d="M3 6H21 M3 12H21 M3 18H21" />
-            </svg>
-        </button>
-        <nav aria-label="Navegação principal" class="menu" data-lista="lista">
-            <div class="menu-mobile-top">
+      <header>
+        <div class="barradnav">
+            <a class="marca" href="index.html">
                 <img src="img/sempre_humilde_vetorial.svg" alt="Logo Sempre Humilde">
-                <button type="button" class="botao-fechar" data-fechar="fechar" aria-label="Fechar menu">
-                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                        stroke-linecap="round" stroke-linejoin="round">
-                        <line x1="18" y1="6" x2="6" y2="18"></line>
-                        <line x1="6" y1="6" x2="18" y2="18"></line>
+            </a>
+            <button class="hamburger" data-hamburger="hamburger" aria-label="Abrir menu">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none"
+                    stroke="white" stroke-width="2" stroke-linecap="round">
+                    <path d="M3 6H21 M3 12H21 M3 18H21" />
+                </svg>
+            </button>
+            <nav aria-label="Navegação principal" class="menu" data-lista="lista">
+                <div class="menu-mobile-top">
+                    <img src="img/sempre_humilde_vetorial.svg" alt="Logo Sempre Humilde">
+                    <button type="button" class="botao-fechar" data-fechar="fechar" aria-label="Fechar menu">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="18" y1="6" x2="6" y2="18"></line>
+                            <line x1="6" y1="6" x2="18" y2="18"></line>
+                        </svg>
+                    </button>
+                    <div class="menu-mobile-slogan">
+                        <p class="grande">Vista sua <br> essência</p>
+                    </div>
+                </div>
+                <ul class="menu-lista">
+                    <li>
+                        <a  href="index.html">
+                            <span>Início</span>
+                            <span class="meu-mobile-redirecinamneto">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <polyline points="9 18 15 12 9 6"></polyline>
+                                </svg>
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="produtos.html" data-menu-produtos="produtos">
+                            <span class="noneHover">Produtos</span>
+                            <span class=" notROXO animacao-seta meu-mobile-redirecinamneto">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <polyline points="9 18 15 12 9 6"></polyline>
+                                </svg>
+                            </span>
+                        </a>
+                        <ul class="submenu" data-menu-lista="lista">
+                            <li><a href="produtos.html#ball">Dragon Ball</a></li>
+                            <li><a href="produtos.html#anime">One Piece</a></li>
+                            <li><a href="produtos.html#games">Games</a></li>
+                            <li><a href="produtos.html#pop">Pop Culture</a></li>
+                        </ul>
+                    </li>
+                    <li class="ativo">
+                        <a href="historia.html">
+                            <span>Nossa história</span>
+                            <span class="meu-mobile-redirecinamneto">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <polyline points="9 18 15 12 9 6"></polyline>
+                                </svg>
+                            </span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+             <div>
+                <a class="carrinho" href="#" aria-label="Carrinho" data-carrinho="carrinho">
+                    <span class="carrinho-contador" data-carrinho-contador>0</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 180" width="30" height="30">
+                        <g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"
+                            stroke-linejoin="round">
+                            <path d="M17 22h18l17 91h99l22-68H43" />
+                            <path d="M56 113l-5 17h108" />
+                            <circle cx="69" cy="148" r="8" />
+                            <circle cx="148" cy="148" r="8" />
+                            <path d="M79 65h65M85 85h53" />
+                        </g>
                     </svg>
-                </button>
-                <div class="menu-mobile-slogan">
-                    <p class="grande">Vista sua <br> essência</p>
+                </a>
+                <div class="aba-carrinho" data-menu-carrinho="carrinho">
+
                 </div>
             </div>
-            <ul class="menu-lista">
-                <li >
-                    <a href="index.html">
-                        <span>Início</span>
-                        <span class="meu-mobile-redirecinamneto">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                                <polyline points="9 18 15 12 9 6"></polyline>
-                            </svg>
-                        </span>
-                    </a>
-                </li>
-                <li>
-                    <a href="produtos.html">
-                        <span>Produtos</span>
-                        <span class="meu-mobile-redirecinamneto">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                                <polyline points="9 18 15 12 9 6"></polyline>
-                            </svg>
-                        </span>
-                    </a>
-                </li>
-                <li class="ativo">
-                    <a href="historia.html" class="ativo">
-                        <span>Nossa história</span>
-                        <span class="meu-mobile-redirecinamneto">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                                <polyline points="9 18 15 12 9 6"></polyline>
-                            </svg>
-                        </span>
-                    </a>
-                </li>
-            </ul>
-            <div class="faixa02" aria-hidden="true">
-                <span class="faixamove">SEMPRE HUMILDE ✦ SEMPRE HUMILDE ✦ </span>
-            </div>
-        </nav>
-
-        <a class="carrinho" href="#" aria-label="Carrinho">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 180" width="30" height="30">
-                <g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M17 22h18l17 91h99l22-68H43" />
-                    <path d="M56 113l-5 17h108" />
-                    <circle cx="69" cy="148" r="8" />
-                    <circle cx="148" cy="148" r="8" />
-                    <path d="M79 65h65M85 85h53" />
-                </g>
-            </svg>
-        </a>
-    </div>
+        </div>
     </header>
     <main class="pagina-historia">
 
