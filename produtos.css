@@ -8,6 +8,7 @@
     --preto: #08090b;
     --preto-2: #111318;
     --cinza: #a5a5ad;
+    --cinza-escuro: #2e3038;
     --branco: #f5f5f5;
     --roxo: #9333ea;
     --roxo-escuro: #5b21b6;
@@ -217,32 +218,165 @@
     font-family: var(--fonte-texto);
     font-size: 1rem;
     padding: 5px 10px 5px 10px;
-    background-color: #111113;
-    border: 1px solid var(--branco);
-    color: var(--roxo-escuro);
+    background-color: transparent;
+    border: 1px solid var(--cinza-escuro);
+    color: var(--branco);
 }
 
 .card-tamanho:hover {
-    background-color: var(--roxo-claro);
+    border: 1px solid var(--roxo-escuro);
     color: var(--branco);
     transition: 0.3s;
 }
 
-.btn-comprar{
- background-color: var(--preto-2);
- color: var(--roxo-escuro);
- padding: 10px;
- font-size: .85rem;
- font-family: var(--fonte-texto);
- text-transform: uppercase;
- border: 1px solid var(--branco);
+.btn-comprar {
+    background-color: var(--roxo-escuro);
+    color: var(--branco);
+    padding: 10px;
+    font-size: .85rem;
+    font-family: var(--fonte-texto);
+    text-transform: uppercase;
+    border: 1px solid var(--roxo-escuro);
+    border-radius: .3rem;
 }
 
-.btn-comprar:hover{
-    background-color: var(--roxo-claro);
+.btn-comprar:hover {
+    background-color: transparent;
     color: var(--branco);
     transition: .3s;
 }
+
+.carrinho-header {
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem;
+    background-color: var(--preto-2);
+    font-family: var(--fonte-titulo);
+    font-size: 1.3rem;
+}
+
+.botao-fechar-carrinho {
+    background-color: transparent;
+    border: none;
+    color: var(--branco);
+    cursor: pointer;
+}
+
+.carrinho-main {
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+    gap: 1rem;
+    flex: 1;
+
+}
+
+.carrinho-itens {
+    display: flex;
+    gap: 10px;
+    flex-shrink: 0;
+    position: relative;
+    background-color: var(--preto-2);
+    border-radius: 10px;
+
+}
+
+.carrinho-itens img {
+    max-width: 30%;
+    border-radius: 10px;
+
+}
+
+.carrinho-produto-infor {
+    font-family: var(--fonte-texto);
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    text-transform: uppercase;
+
+}
+
+.carrinho-produto-remover {
+    background-color: transparent;
+    color: var(--cinza);
+    border: none;
+    position: absolute;
+    right: 10px;
+    top: 10px;
+}
+
+.carrinho-produto-remover:hover {
+    color: var(--branco);
+    transition: .3s;
+    cursor: pointer;
+}
+
+.carrinho-item-tamanho {
+    color: var(--cinza);
+    margin-bottom: 5px;
+}
+
+.carrinho-item-preco {
+    color: var(--roxo);
+    font-weight: bold;
+}
+
+.carrinho-produtos-acoes {
+    background-color: var(--preto);
+    color: var(--branco);
+    border-radius: 5px;
+    border: 1px solid #a5a5ad5b;
+    max-width: 70px;
+}
+
+.carrinho-produtos-quantidade {
+    display: flex;
+    justify-content: space-around;
+}
+
+.carrinho-produtos-quantidade button {
+    color: var(--branco);
+    background-color: transparent;
+    border: none;
+    font-size: 1.3rem;
+    cursor: pointer;
+}
+
+.carrinho-footer {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--preto-2);
+    padding: 1.3rem;
+    gap: 10px;
+
+}
+
+.total {
+    display: flex;
+    justify-content: space-between;
+    font-family: var(--fonte-titulo);
+    font-size: 1.5rem;
+    text-transform: uppercase;
+}
+
+.carrinho-botao {
+    font-family: var(--fonte-texto);
+    font-size: 1rem;
+    text-transform: uppercase;
+    background-color: var(--roxo-escuro);
+    padding: .85rem;
+    border: 1px solid var(--roxo-escuro);
+    border-radius: .2rem;
+    color: var(--branco);
+    box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.303);
+
+}
+
+.carrinho-botao:hover {
+    background-color: transparent;
+    transition: 0.3s;
+}
+
 /*
     600PX
  */
@@ -410,15 +544,16 @@
         font-size: 9px;
     }
 
-    .tamanhos{
-        gap:6px ;
-       
-    }
-    .card-tamanho{
- font-size:.85rem ;
+    .tamanhos {
+        gap: 3px;
+
     }
 
-    .btn-comprar{
+    .card-tamanho {
+        font-size: .85rem;
+    }
+
+    .btn-comprar {
         font-size: .65rem;
     }
 

@@ -93,7 +93,7 @@
                 </a>
                 <div class="aba-carrinho" data-menu-carrinho="carrinho">
                     <div class="carrinho-header">
-                        <h3>Seus produtos</h3>
+                        <h3>Meu carrinho</h3>
                         <button type="button" class="botao-fechar-carrinho" data-fechar-carrinho="fecharCarrinho"
                             aria-label="Fechar carrinho">
                             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
@@ -103,29 +103,28 @@
                             </svg>
                         </button>
                     </div>
-                    <div class="carrinho-main">
-                        <div class="carrinho-itens" data-itens-carrinho>
 
-                        </div>
-                        <span>total:</span>
-                        <strong data-total>R$ 0,00</strong>
+                    
+                    <div class="carrinho-main" data-itens-carrinho></div>
 
-                    </div>
                     <div class="carrinho-footer">
+                        <div class="total">
+                            <span>total: </span>
+                            <strong data-total>R$ 0,00</strong>
+                        </div>
                         <button type="button" class="carrinho-botao" data-finalizar-botao>
                             finalizar pedido
                         </button>
                     </div>
                 </div>
             </div>
-        </div>
     </header>
     <main>
         <section class="banner">
             <picture>
                 <source media="(max-width: 400px)" srcset="img/banner_400px.webp">
-                <source media="(max-width: 600px)" srcset="img/banner_600px.png">
-                <img class="fundo" src="img/banner.jpg" alt="Banner Sempre Humilde">
+                <source media="(max-width: 600px)" srcset="img/banner_600px.webp">
+                <img class="fundo" src="img/banner.webp" alt="Banner Sempre Humilde">
             </picture>
             <div class="particulas"></div>
         </section>
@@ -156,7 +155,7 @@
                         <h3>Camiseta Goku Blue</h3>
                         <strong>R$ 79,90</strong>
                         <div class="tamanhos">
-                           <button type="button" data-tamanho="P" class="card-tamanho">P</button>
+                            <button type="button" data-tamanho="P" class="card-tamanho">P</button>
                             <button type="button" data-tamanho="M" class="card-tamanho">M</button>
                             <button type="button" data-tamanho="G" class="card-tamanho">G</button>
                             <button type="button" data-tamanho="GG" class="card-tamanho">GG</button>
@@ -198,7 +197,7 @@
                         <h3>Camiseta Vegeta</h3>
                         <strong>R$ 79,90</strong>
                         <div class="tamanhos">
-                           <button type="button" data-tamanho="P" class="card-tamanho">P</button>
+                            <button type="button" data-tamanho="P" class="card-tamanho">P</button>
                             <button type="button" data-tamanho="M" class="card-tamanho">M</button>
                             <button type="button" data-tamanho="G" class="card-tamanho">G</button>
                             <button type="button" data-tamanho="GG" class="card-tamanho">GG</button>
@@ -219,7 +218,7 @@
                         <h3>Camiseta Vegito Branca</h3>
                         <strong>R$ 79,90</strong>
                         <div class="tamanhos">
-                       <button type="button" data-tamanho="P" class="card-tamanho">P</button>
+                            <button type="button" data-tamanho="P" class="card-tamanho">P</button>
                             <button type="button" data-tamanho="M" class="card-tamanho">M</button>
                             <button type="button" data-tamanho="G" class="card-tamanho">G</button>
                             <button type="button" data-tamanho="GG" class="card-tamanho">GG</button>
@@ -240,7 +239,7 @@
                         <h3>Camiseta Majin Boo</h3>
                         <strong>R$ 79,90</strong>
                         <div class="tamanhos">
-                     <button type="button" data-tamanho="P" class="card-tamanho">P</button>
+                            <button type="button" data-tamanho="P" class="card-tamanho">P</button>
                             <button type="button" data-tamanho="M" class="card-tamanho">M</button>
                             <button type="button" data-tamanho="G" class="card-tamanho">G</button>
                             <button type="button" data-tamanho="GG" class="card-tamanho">GG</button>
@@ -269,7 +268,7 @@
                         <h3>Camiseta Monkey D. Luffy</h3>
                         <strong>R$ 79,90</strong>
                         <div class="tamanhos">
-                          <button type="button" data-tamanho="P" class="card-tamanho">P</button>
+                            <button type="button" data-tamanho="P" class="card-tamanho">P</button>
                             <button type="button" data-tamanho="M" class="card-tamanho">M</button>
                             <button type="button" data-tamanho="G" class="card-tamanho">G</button>
                             <button type="button" data-tamanho="GG" class="card-tamanho">GG</button>
@@ -290,7 +289,7 @@
                         <h3>Camiseta Roronoa Zoro</h3>
                         <strong>R$ 79,90</strong>
                         <div class="tamanhos">
-                        <button type="button" data-tamanho="P" class="card-tamanho">P</button>
+                            <button type="button" data-tamanho="P" class="card-tamanho">P</button>
                             <button type="button" data-tamanho="M" class="card-tamanho">M</button>
                             <button type="button" data-tamanho="G" class="card-tamanho">G</button>
                             <button type="button" data-tamanho="GG" class="card-tamanho">GG</button>
@@ -302,7 +301,7 @@
                     </div>
                 </article>
 
-                <article class="produto-card">
+                <article class="produto-card" >
                     <div class="produto-img">
                         <img src="img/produtos/Sanji-vers.webp" alt="Camiseta Vinsmoke Sanji">
                     </div>
@@ -311,7 +310,7 @@
                         <h3>Camiseta Vinsmoke Sanji</h3>
                         <strong>R$ 79,90</strong>
                         <div class="tamanhos">
-                       <button type="button" data-tamanho="P" class="card-tamanho">P</button>
+                            <button type="button" data-tamanho="P" class="card-tamanho">P</button>
                             <button type="button" data-tamanho="M" class="card-tamanho">M</button>
                             <button type="button" data-tamanho="G" class="card-tamanho">G</button>
                             <button type="button" data-tamanho="GG" class="card-tamanho">GG</button>
@@ -332,7 +331,7 @@
                         <h3>Camiseta Portgas D. Ace</h3>
                         <strong>R$ 79,90</strong>
                         <div class="tamanhos">
-                        <button type="button" data-tamanho="P" class="card-tamanho">P</button>
+                            <button type="button" data-tamanho="P" class="card-tamanho">P</button>
                             <button type="button" data-tamanho="M" class="card-tamanho">M</button>
                             <button type="button" data-tamanho="G" class="card-tamanho">G</button>
                             <button type="button" data-tamanho="GG" class="card-tamanho">GG</button>
@@ -353,7 +352,7 @@
                         <h3>Camiseta Brook</h3>
                         <strong>R$ 79,90</strong>
                         <div class="tamanhos">
-                           <button type="button" data-tamanho="P" class="card-tamanho">P</button>
+                            <button type="button" data-tamanho="P" class="card-tamanho">P</button>
                             <button type="button" data-tamanho="M" class="card-tamanho">M</button>
                             <button type="button" data-tamanho="G" class="card-tamanho">G</button>
                             <button type="button" data-tamanho="GG" class="card-tamanho">GG</button>
@@ -374,7 +373,7 @@
                         <h3>Camiseta Trafalgar Law</h3>
                         <strong>R$ 79,90</strong>
                         <div class="tamanhos">
-                          <button type="button" data-tamanho="P" class="card-tamanho">P</button>
+                            <button type="button" data-tamanho="P" class="card-tamanho">P</button>
                             <button type="button" data-tamanho="M" class="card-tamanho">M</button>
                             <button type="button" data-tamanho="G" class="card-tamanho">G</button>
                             <button type="button" data-tamanho="GG" class="card-tamanho">GG</button>
@@ -425,7 +424,7 @@
                         <h3>Camiseta Bob Esponja Vice Bikini</h3>
                         <strong>R$ 79,90</strong>
                         <div class="tamanhos">
-                         <button type="button" data-tamanho="P" class="card-tamanho">P</button>
+                            <button type="button" data-tamanho="P" class="card-tamanho">P</button>
                             <button type="button" data-tamanho="M" class="card-tamanho">M</button>
                             <button type="button" data-tamanho="G" class="card-tamanho">G</button>
                             <button type="button" data-tamanho="GG" class="card-tamanho">GG</button>
@@ -496,7 +495,7 @@
                         <h3>Camiseta Hello Kitty</h3>
                         <strong>R$ 79,90</strong>
                         <div class="tamanhos">
-                         <button type="button" data-tamanho="P" class="card-tamanho">P</button>
+                            <button type="button" data-tamanho="P" class="card-tamanho">P</button>
                             <button type="button" data-tamanho="M" class="card-tamanho">M</button>
                             <button type="button" data-tamanho="G" class="card-tamanho">G</button>
                             <button type="button" data-tamanho="GG" class="card-tamanho">GG</button>

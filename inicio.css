@@ -138,8 +138,8 @@ header {
 
 .aba-carrinho {
     display: flex;
-    flex-direction: column;
     justify-content: space-between;
+    flex-direction: column;
     position: fixed;
     top: 0;
     right: 0;
