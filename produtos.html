@@ -15,15 +15,18 @@
             <a class="marca" href="index.html">
                 <img src="img/sempre_humilde_vetorial.svg" alt="Logo Sempre Humilde">
             </a>
+
             <button class="hamburger" data-hamburger="hamburger" aria-label="Abrir menu">
                 <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none"
                     stroke="white" stroke-width="2" stroke-linecap="round">
                     <path d="M3 6H21 M3 12H21 M3 18H21" />
                 </svg>
             </button>
+
             <nav aria-label="Navegação principal" class="menu" data-lista="lista">
                 <div class="menu-mobile-top">
                     <img src="img/sempre_humilde_vetorial.svg" alt="Logo Sempre Humilde">
+
                     <button type="button" class="botao-fechar" data-fechar="fechar" aria-label="Fechar menu">
                         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                             stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -31,10 +34,12 @@
                             <line x1="6" y1="6" x2="18" y2="18"></line>
                         </svg>
                     </button>
+
                     <div class="menu-mobile-slogan">
                         <p class="grande">Vista sua <br> essência</p>
                     </div>
                 </div>
+
                 <ul class="menu-lista">
                     <li>
                         <a href="index.html">
@@ -47,6 +52,7 @@
                             </span>
                         </a>
                     </li>
+
                     <li class="ativo">
                         <a href="produtos.html" data-menu-produtos="produtos">
                             <span>Produtos</span>
@@ -57,6 +63,7 @@
                                 </svg>
                             </span>
                         </a>
+
                         <ul class="submenu" data-menu-lista="lista">
                             <li><a href="produtos.html#ball">Dragon Ball</a></li>
                             <li><a href="produtos.html#anime">One Piece</a></li>
@@ -64,6 +71,7 @@
                             <li><a href="produtos.html#pop">Pop Culture</a></li>
                         </ul>
                     </li>
+
                     <li>
                         <a href="historia.html">
                             <span>Nossa história</span>
@@ -77,9 +85,11 @@
                     </li>
                 </ul>
             </nav>
+
             <div>
                 <a class="carrinho" href="#" aria-label="Carrinho" data-carrinho="carrinho">
                     <span class="carrinho-contador" data-carrinho-contador>0</span>
+
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 180" width="30" height="30">
                         <g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"
                             stroke-linejoin="round">
@@ -91,11 +101,13 @@
                         </g>
                     </svg>
                 </a>
+
                 <div class="aba-carrinho" data-menu-carrinho="carrinho">
                     <div class="carrinho-header">
                         <h3>Meu carrinho</h3>
-                        <button type="button" class="botao-fechar-carrinho" data-fechar-carrinho="fecharCarrinho"
-                            aria-label="Fechar carrinho">
+
+                        <button type="button" class="botao-fechar-carrinho"
+                            data-fechar-carrinho="fecharCarrinho" aria-label="Fechar carrinho">
                             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                                 <line x1="18" y1="6" x2="6" y2="18"></line>
@@ -104,7 +116,6 @@
                         </button>
                     </div>
 
-                    
                     <div class="carrinho-main" data-itens-carrinho></div>
 
                     <div class="carrinho-footer">
@@ -112,13 +123,16 @@
                             <span>total: </span>
                             <strong data-total>R$ 0,00</strong>
                         </div>
+
                         <button type="button" class="carrinho-botao" data-finalizar-botao>
                             finalizar pedido
                         </button>
                     </div>
                 </div>
             </div>
+        </div>
     </header>
+
     <main>
         <section class="banner">
             <picture>
@@ -139,12 +153,15 @@
                 <a href="#pop">Pop Culture</a>
             </div>
 
-            <!-- 01 / DRAGON BALL -->
+
+
             <div class="categoria01" id="ball">
                 <p>01 / COLLECTION</p>
                 <h2>Dragon Ball</h2>
             </div>
+
             <div class="produtos-grid">
+
                 <article class="produto-card">
                     <div class="produto-img">
                         <img src="img/produtos/goku-blue-vers.webp" alt="Camiseta Goku Blue">
@@ -154,16 +171,7 @@
                         <p>DRAGON BALL COLLECTION</p>
                         <h3>Camiseta Goku Blue</h3>
                         <strong>R$ 79,90</strong>
-                        <div class="tamanhos">
-                            <button type="button" data-tamanho="P" class="card-tamanho">P</button>
-                            <button type="button" data-tamanho="M" class="card-tamanho">M</button>
-                            <button type="button" data-tamanho="G" class="card-tamanho">G</button>
-                            <button type="button" data-tamanho="GG" class="card-tamanho">GG</button>
-                        </div>
-                        <button type="button" class="btn-comprar" data-comprar data-nome="Camiseta Goku Blue"
-                            data-preco="79.90">
-                            Adicionar ao carrinho
-                        </button>
+                        <a href="produtoD.html?id=goku-blue"  class="btn-comprar">VER PRODUTO</a>
                     </div>
                 </article>
 
@@ -175,16 +183,7 @@
                         <p>DRAGON BALL COLLECTION</p>
                         <h3>Camiseta Broly</h3>
                         <strong>R$ 79,90</strong>
-                        <div class="tamanhos">
-                            <button type="button" data-tamanho="P" class="card-tamanho">P</button>
-                            <button type="button" data-tamanho="M" class="card-tamanho">M</button>
-                            <button type="button" data-tamanho="G" class="card-tamanho">G</button>
-                            <button type="button" data-tamanho="GG" class="card-tamanho">GG</button>
-                        </div>
-                        <button type="button" class="btn-comprar" data-comprar data-nome="Camiseta Broly"
-                            data-preco="79.90">
-                            Adicionar ao carrinho
-                        </button>
+                       <a href="produtoD.html?id=broly" class="btn-comprar">VER PRODUTO</a>
                     </div>
                 </article>
 
@@ -196,16 +195,7 @@
                         <p>DRAGON BALL COLLECTION</p>
                         <h3>Camiseta Vegeta</h3>
                         <strong>R$ 79,90</strong>
-                        <div class="tamanhos">
-                            <button type="button" data-tamanho="P" class="card-tamanho">P</button>
-                            <button type="button" data-tamanho="M" class="card-tamanho">M</button>
-                            <button type="button" data-tamanho="G" class="card-tamanho">G</button>
-                            <button type="button" data-tamanho="GG" class="card-tamanho">GG</button>
-                        </div>
-                        <button type="button" class="btn-comprar" data-comprar data-nome="Camiseta Vegeta"
-                            data-preco="79.90">
-                            Adicionar ao carrinho
-                        </button>
+                       <a href="produtoD.html?id=vegeta" class="btn-comprar">VER PRODUTO</a>
                     </div>
                 </article>
 
@@ -217,16 +207,7 @@
                         <p>DRAGON BALL COLLECTION</p>
                         <h3>Camiseta Vegito Branca</h3>
                         <strong>R$ 79,90</strong>
-                        <div class="tamanhos">
-                            <button type="button" data-tamanho="P" class="card-tamanho">P</button>
-                            <button type="button" data-tamanho="M" class="card-tamanho">M</button>
-                            <button type="button" data-tamanho="G" class="card-tamanho">G</button>
-                            <button type="button" data-tamanho="GG" class="card-tamanho">GG</button>
-                        </div>
-                        <button type="button" class="btn-comprar" data-comprar data-nome="Camiseta Vegito Branca"
-                            data-preco="79.90">
-                            Adicionar ao carrinho
-                        </button>
+                       <a href="produtoD.html?id=Vegito-branco"  class="btn-comprar">VER PRODUTO</a>
                     </div>
                 </article>
 
@@ -238,26 +219,20 @@
                         <p>DRAGON BALL COLLECTION</p>
                         <h3>Camiseta Majin Boo</h3>
                         <strong>R$ 79,90</strong>
-                        <div class="tamanhos">
-                            <button type="button" data-tamanho="P" class="card-tamanho">P</button>
-                            <button type="button" data-tamanho="M" class="card-tamanho">M</button>
-                            <button type="button" data-tamanho="G" class="card-tamanho">G</button>
-                            <button type="button" data-tamanho="GG" class="card-tamanho">GG</button>
-                        </div>
-                        <button type="button" class="btn-comprar" data-comprar data-nome="Camiseta Majin Boo"
-                            data-preco="79.90">
-                            Adicionar ao carrinho
-                        </button>
+                        <a href="produtoD.html?id=majin-boo"  class="btn-comprar">VER PRODUTO</a>
                     </div>
                 </article>
+
             </div>
 
-            <!-- 02 / ONE PIECE -->
+
             <div class="categoria01" id="anime">
                 <p>02 / COLLECTION</p>
                 <h2>One Piece</h2>
             </div>
+
             <div class="produtos-grid">
+
                 <article class="produto-card">
                     <div class="produto-img">
                         <img src="img/produtos/Luffy-vers.webp" alt="Camiseta Monkey D. Luffy">
@@ -267,16 +242,7 @@
                         <p>ONE PIECE COLLECTION</p>
                         <h3>Camiseta Monkey D. Luffy</h3>
                         <strong>R$ 79,90</strong>
-                        <div class="tamanhos">
-                            <button type="button" data-tamanho="P" class="card-tamanho">P</button>
-                            <button type="button" data-tamanho="M" class="card-tamanho">M</button>
-                            <button type="button" data-tamanho="G" class="card-tamanho">G</button>
-                            <button type="button" data-tamanho="GG" class="card-tamanho">GG</button>
-                        </div>
-                        <button type="button" class="btn-comprar" data-comprar data-nome="Camiseta Monkey D. Luffy"
-                            data-preco="79.90">
-                            Adicionar ao carrinho
-                        </button>
+                        <a href="produtoD.html?id=Luffy"  class="btn-comprar">VER PRODUTO</a>
                     </div>
                 </article>
 
@@ -288,20 +254,11 @@
                         <p>ONE PIECE COLLECTION</p>
                         <h3>Camiseta Roronoa Zoro</h3>
                         <strong>R$ 79,90</strong>
-                        <div class="tamanhos">
-                            <button type="button" data-tamanho="P" class="card-tamanho">P</button>
-                            <button type="button" data-tamanho="M" class="card-tamanho">M</button>
-                            <button type="button" data-tamanho="G" class="card-tamanho">G</button>
-                            <button type="button" data-tamanho="GG" class="card-tamanho">GG</button>
-                        </div>
-                        <button type="button" class="btn-comprar" data-comprar data-nome="Camiseta Roronoa Zoro"
-                            data-preco="79.90">
-                            Adicionar ao carrinho
-                        </button>
+                      <a href="produtoD.html?id=Zoro"  class="btn-comprar">VER PRODUTO</a>
                     </div>
                 </article>
 
-                <article class="produto-card" >
+                <article class="produto-card">
                     <div class="produto-img">
                         <img src="img/produtos/Sanji-vers.webp" alt="Camiseta Vinsmoke Sanji">
                     </div>
@@ -309,16 +266,7 @@
                         <p>ONE PIECE COLLECTION</p>
                         <h3>Camiseta Vinsmoke Sanji</h3>
                         <strong>R$ 79,90</strong>
-                        <div class="tamanhos">
-                            <button type="button" data-tamanho="P" class="card-tamanho">P</button>
-                            <button type="button" data-tamanho="M" class="card-tamanho">M</button>
-                            <button type="button" data-tamanho="G" class="card-tamanho">G</button>
-                            <button type="button" data-tamanho="GG" class="card-tamanho">GG</button>
-                        </div>
-                        <button type="button" class="btn-comprar" data-comprar data-nome="Camiseta Vinsmoke Sanji"
-                            data-preco="79.90">
-                            Adicionar ao carrinho
-                        </button>
+                        <a href="produtoD.html?id=Sanji"  class="btn-comprar">VER PRODUTO</a>
                     </div>
                 </article>
 
@@ -330,16 +278,7 @@
                         <p>ONE PIECE COLLECTION</p>
                         <h3>Camiseta Portgas D. Ace</h3>
                         <strong>R$ 79,90</strong>
-                        <div class="tamanhos">
-                            <button type="button" data-tamanho="P" class="card-tamanho">P</button>
-                            <button type="button" data-tamanho="M" class="card-tamanho">M</button>
-                            <button type="button" data-tamanho="G" class="card-tamanho">G</button>
-                            <button type="button" data-tamanho="GG" class="card-tamanho">GG</button>
-                        </div>
-                        <button type="button" class="btn-comprar" data-comprar data-nome="Camiseta Portgas D. Ace"
-                            data-preco="79.90">
-                            Adicionar ao carrinho
-                        </button>
+                        <a href="produtoD.html?id=ace"  class="btn-comprar">VER PRODUTO</a>
                     </div>
                 </article>
 
@@ -351,16 +290,7 @@
                         <p>ONE PIECE COLLECTION</p>
                         <h3>Camiseta Brook</h3>
                         <strong>R$ 79,90</strong>
-                        <div class="tamanhos">
-                            <button type="button" data-tamanho="P" class="card-tamanho">P</button>
-                            <button type="button" data-tamanho="M" class="card-tamanho">M</button>
-                            <button type="button" data-tamanho="G" class="card-tamanho">G</button>
-                            <button type="button" data-tamanho="GG" class="card-tamanho">GG</button>
-                        </div>
-                        <button type="button" class="btn-comprar" data-comprar data-nome="Camiseta Brook"
-                            data-preco="79.90">
-                            Adicionar ao carrinho
-                        </button>
+                       <a href="produtoD.html?id=brook"  class="btn-comprar">VER PRODUTO</a>
                     </div>
                 </article>
 
@@ -372,45 +302,32 @@
                         <p>ONE PIECE COLLECTION</p>
                         <h3>Camiseta Trafalgar Law</h3>
                         <strong>R$ 79,90</strong>
-                        <div class="tamanhos">
-                            <button type="button" data-tamanho="P" class="card-tamanho">P</button>
-                            <button type="button" data-tamanho="M" class="card-tamanho">M</button>
-                            <button type="button" data-tamanho="G" class="card-tamanho">G</button>
-                            <button type="button" data-tamanho="GG" class="card-tamanho">GG</button>
-                        </div>
-                        <button type="button" class="btn-comprar" data-comprar data-nome="Camiseta Trafalgar Law"
-                            data-preco="79.90">
-                            Adicionar ao carrinho
-                        </button>
+                        <a href="produtoD.html?id=law"  class="btn-comprar">VER PRODUTO</a>
                     </div>
                 </article>
+
             </div>
 
-            <!-- 03 / GTA 6 -->
+  
+
             <div class="categoria01" id="games">
                 <p id="GTA">03 / COLLECTION</p>
                 <h2>GTA 6</h2>
             </div>
+
             <div class="produtos-grid">
+
                 <article class="produto-card">
                     <div class="produto-img">
-                        <img src="img/produtos/Bob Esponja em GTA-vres.webp" alt="Camiseta Bob Esponja em GTA Branca">
+                        <img src="img/produtos/Bob Esponja em GTA-vres.webp"
+                            alt="Camiseta Bob Esponja em GTA Branca">
                         <span>DESTAQUE</span>
                     </div>
                     <div class="produto-info">
                         <p>GAMES COLLECTION</p>
                         <h3>Camiseta Bob Esponja GTA (Branca)</h3>
                         <strong>R$ 79,90</strong>
-                        <div class="tamanhos">
-                            <button type="button" data-tamanho="P" class="card-tamanho">P</button>
-                            <button type="button" data-tamanho="M" class="card-tamanho">M</button>
-                            <button type="button" data-tamanho="G" class="card-tamanho">G</button>
-                            <button type="button" data-tamanho="GG" class="card-tamanho">GG</button>
-                        </div>
-                        <button type="button" class="btn-comprar" data-comprar
-                            data-nome="Camiseta Bob Esponja GTA (Branca)" data-preco="79.90">
-                            Adicionar ao carrinho
-                        </button>
+                      <a href="produtoD.html?id=bob-gta"  class="btn-comprar">VER PRODUTO</a>
                     </div>
                 </article>
 
@@ -423,16 +340,7 @@
                         <p>GAMES COLLECTION</p>
                         <h3>Camiseta Bob Esponja Vice Bikini</h3>
                         <strong>R$ 79,90</strong>
-                        <div class="tamanhos">
-                            <button type="button" data-tamanho="P" class="card-tamanho">P</button>
-                            <button type="button" data-tamanho="M" class="card-tamanho">M</button>
-                            <button type="button" data-tamanho="G" class="card-tamanho">G</button>
-                            <button type="button" data-tamanho="GG" class="card-tamanho">GG</button>
-                        </div>
-                        <button type="button" class="btn-comprar" data-comprar
-                            data-nome="Camiseta Bob Esponja Vice Bikini" data-preco="79.90">
-                            Adicionar ao carrinho
-                        </button>
+                       <a href="produtoD.html?id=bob-vice"  class="btn-comprar">VER PRODUTO</a>
                     </div>
                 </article>
 
@@ -444,26 +352,20 @@
                         <p>GAMES COLLECTION</p>
                         <h3>Camiseta Patrick Vice Bikini</h3>
                         <strong>R$ 79,90</strong>
-                        <div class="tamanhos">
-                            <button type="button" data-tamanho="P" class="card-tamanho">P</button>
-                            <button type="button" data-tamanho="M" class="card-tamanho">M</button>
-                            <button type="button" data-tamanho="G" class="card-tamanho">G</button>
-                            <button type="button" data-tamanho="GG" class="card-tamanho">GG</button>
-                        </div>
-                        <button type="button" class="btn-comprar" data-comprar data-nome="Camiseta Patrick Vice Bikini"
-                            data-preco="79.90">
-                            Adicionar ao carrinho
-                        </button>
+                        <a href="produtoD.html?id=patrick-gta"  class="btn-comprar">VER PRODUTO</a>
                     </div>
                 </article>
+
             </div>
 
-            <!-- 04 / POP CULTURE -->
+
             <div class="categoria01" id="pop">
                 <p>04 / COLLECTION</p>
                 <h2>Pop Culture</h2>
             </div>
+
             <div class="produtos-grid">
+
                 <article class="produto-card">
                     <div class="produto-img">
                         <img src="img/produtos/escanor-fent.webp" alt="Camiseta Escanor Sempre Humilde">
@@ -473,16 +375,7 @@
                         <p>POP CULTURE COLLECTION</p>
                         <h3>Camiseta Escanor</h3>
                         <strong>R$ 79,90</strong>
-                        <div class="tamanhos">
-                            <button type="button" data-tamanho="P" class="card-tamanho">P</button>
-                            <button type="button" data-tamanho="M" class="card-tamanho">M</button>
-                            <button type="button" data-tamanho="G" class="card-tamanho">G</button>
-                            <button type="button" data-tamanho="GG" class="card-tamanho">GG</button>
-                        </div>
-                        <button type="button" class="btn-comprar" data-comprar data-nome="Camiseta Escanor"
-                            data-preco="79.90">
-                            Adicionar ao carrinho
-                        </button>
+                       <a href="produtoD.html?id=escanor"  class="btn-comprar">VER PRODUTO</a>
                     </div>
                 </article>
 
@@ -494,16 +387,7 @@
                         <p>POP CULTURE COLLECTION</p>
                         <h3>Camiseta Hello Kitty</h3>
                         <strong>R$ 79,90</strong>
-                        <div class="tamanhos">
-                            <button type="button" data-tamanho="P" class="card-tamanho">P</button>
-                            <button type="button" data-tamanho="M" class="card-tamanho">M</button>
-                            <button type="button" data-tamanho="G" class="card-tamanho">G</button>
-                            <button type="button" data-tamanho="GG" class="card-tamanho">GG</button>
-                        </div>
-                        <button type="button" class="btn-comprar" data-comprar data-nome="Camiseta Hello Kitty"
-                            data-preco="79.90">
-                            Adicionar ao carrinho
-                        </button>
+                       <a href="produtoD.html?id=hello-kitty"  class="btn-comprar">VER PRODUTO</a>
                     </div>
                 </article>
 
@@ -515,18 +399,10 @@
                         <p>POP CULTURE COLLECTION</p>
                         <h3>Camiseta Baki</h3>
                         <strong>R$ 79,90</strong>
-                        <div class="tamanhos">
-                            <button type="button" data-tamanho="P" class="card-tamanho">P</button>
-                            <button type="button" data-tamanho="M" class="card-tamanho">M</button>
-                            <button type="button" data-tamanho="G" class="card-tamanho">G</button>
-                            <button type="button" data-tamanho="GG" class="card-tamanho">GG</button>
-                        </div>
-                        <button type="button" class="btn-comprar" data-comprar data-nome="Camiseta Baki"
-                            data-preco="79.90">
-                            Adicionar ao carrinho
-                        </button>
+                       <a href="produtoD.html?id=baki"  class="btn-comprar">VER PRODUTO</a>
                     </div>
                 </article>
+
             </div>
         </section>
     </main>
@@ -567,11 +443,9 @@
                 </div>
             </div>
 
-
             <div class="rodape-info">
                 <p>© 2026 Sempre Humilde. Vista sua história, carregue sua essência.</p>
             </div>
-
 
             <div class="rodape-pagamentos">
 
@@ -582,7 +456,6 @@
                     </svg>
                     <span>PIX</span>
                 </div>
-
 
                 <div class="selo-pagamento" title="Cartão de Crédito e Débito">
                     <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"
@@ -595,6 +468,7 @@
             </div>
         </div>
     </footer>
+
     <script type="module" src="js.js"></script>
 </body>
 

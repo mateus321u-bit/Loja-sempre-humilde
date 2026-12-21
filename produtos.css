@@ -1,4 +1,4 @@
-@charset "UTF8";
+@charset "UTF-8";
 
 @import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap');
 
@@ -18,23 +18,20 @@
     --largura: 1220px;
 }
 
-/*banner-produtos*/
+/* BANNER */
 
 .banner {
     position: relative;
     max-width: 100%;
     overflow: hidden;
-
-
 }
-
 
 .fundo {
     width: 100%;
     object-fit: cover;
 }
 
-/*barra-d-produtos*/
+/* TODOS OS PRODUTOS */
 
 .todos-produtos {
     background: #08080a;
@@ -51,12 +48,9 @@
 
 .todos-produtos h2 span {
     color: #a020f0;
-
 }
 
-
-
-/* barra-d-camisetas*/
+/* FILTROS */
 
 .filtros {
     display: flex;
@@ -74,6 +68,7 @@
     cursor: pointer;
     transition: .3s;
     text-transform: uppercase;
+    text-decoration: none;
 }
 
 .filtros a:hover,
@@ -82,6 +77,7 @@
     border-color: #a020f0;
 }
 
+/* GRID DE PRODUTOS */
 
 .produtos-grid {
     display: grid;
@@ -89,12 +85,12 @@
     gap: 25px;
 }
 
-/*categorias*/
+/* CATEGORIAS */
 
 .categoria01 {
     border-inline-start: 3px solid var(--roxo-escuro);
     padding-left: 20px;
-    margin: 40px 0px;
+    margin: 40px 0;
 }
 
 .categoria01:hover {
@@ -110,10 +106,9 @@
 .categoria01 h2 {
     text-align: left;
     font-family: var(--fonte-titulo);
-
 }
 
-/* card*/
+/* CARD */
 
 .produto-card {
     display: flex;
@@ -129,15 +124,12 @@
     box-shadow: 0 10px 30px #a020f033;
 }
 
-
-
-/*img */
+/* IMAGENS */
 
 .produto-img {
     background: #19191d;
     position: relative;
     overflow: hidden;
-
 }
 
 .produto-img img {
@@ -161,7 +153,7 @@
     font-size: 11px;
 }
 
-/* infor */
+/* INFORMAÇÕES DO PRODUTO */
 
 .produto-info {
     display: flex;
@@ -191,21 +183,37 @@
     margin-top: auto;
 }
 
-.produto-info a {
-    border: 1px solid var(--cinza);
+
+
+.produto-info .btn-comprar {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
     text-align: center;
-    padding: 10px;
-    font-size: .9rem;
-    font-weight: bold;
+    text-decoration: none;
+
+    background-color: var(--roxo-escuro);
+    color: var(--branco);
+
+    padding: 12px 10px;
+    font-size: .85rem;
+    font-family: var(--fonte-texto);
+    font-weight: 700;
     text-transform: uppercase;
+
+    border: 1px solid var(--roxo-escuro);
+    border-radius: .3rem;
+
+    transition: .3s;
 }
 
-
-.produto-info a:hover {
-    background-color: var(--roxo);
-    border: 1px solid transparent;
-    transition: 0.5s;
+.produto-info .btn-comprar:hover {
+    background-color: transparent;
+    border-color: var(--roxo);
+    color: var(--roxo-claro);
 }
+
+/* TAMANHOS */
 
 .tamanhos {
     display: flex;
@@ -217,7 +225,7 @@
 .card-tamanho {
     font-family: var(--fonte-texto);
     font-size: 1rem;
-    padding: 5px 10px 5px 10px;
+    padding: 5px 10px;
     background-color: transparent;
     border: 1px solid var(--cinza-escuro);
     color: var(--branco);
@@ -226,164 +234,18 @@
 .card-tamanho:hover {
     border: 1px solid var(--roxo-escuro);
     color: var(--branco);
-    transition: 0.3s;
-}
-
-.btn-comprar {
-    background-color: var(--roxo-escuro);
-    color: var(--branco);
-    padding: 10px;
-    font-size: .85rem;
-    font-family: var(--fonte-texto);
-    text-transform: uppercase;
-    border: 1px solid var(--roxo-escuro);
-    border-radius: .3rem;
-}
-
-.btn-comprar:hover {
-    background-color: transparent;
-    color: var(--branco);
     transition: .3s;
 }
 
-.carrinho-header {
-    display: flex;
-    justify-content: space-between;
-    padding: 1rem;
-    background-color: var(--preto-2);
-    font-family: var(--fonte-titulo);
-    font-size: 1.3rem;
+[data-tamanho].ativo {
+    background-color: var(--roxo);
+    color: white;
 }
 
-.botao-fechar-carrinho {
-    background-color: transparent;
-    border: none;
-    color: var(--branco);
-    cursor: pointer;
-}
-
-.carrinho-main {
-    display: flex;
-    flex-direction: column;
-    padding: 1rem;
-    gap: 1rem;
-    flex: 1;
-
-}
-
-.carrinho-itens {
-    display: flex;
-    gap: 10px;
-    flex-shrink: 0;
-    position: relative;
-    background-color: var(--preto-2);
-    border-radius: 10px;
-
-}
-
-.carrinho-itens img {
-    max-width: 30%;
-    border-radius: 10px;
-
-}
-
-.carrinho-produto-infor {
-    font-family: var(--fonte-texto);
-    display: flex;
-    justify-content: center;
-    flex-direction: column;
-    text-transform: uppercase;
-
-}
-
-.carrinho-produto-remover {
-    background-color: transparent;
-    color: var(--cinza);
-    border: none;
-    position: absolute;
-    right: 10px;
-    top: 10px;
-}
-
-.carrinho-produto-remover:hover {
-    color: var(--branco);
-    transition: .3s;
-    cursor: pointer;
-}
-
-.carrinho-item-tamanho {
-    color: var(--cinza);
-    margin-bottom: 5px;
-}
-
-.carrinho-item-preco {
-    color: var(--roxo);
-    font-weight: bold;
-}
-
-.carrinho-produtos-acoes {
-    background-color: var(--preto);
-    color: var(--branco);
-    border-radius: 5px;
-    border: 1px solid #a5a5ad5b;
-    max-width: 70px;
-}
-
-.carrinho-produtos-quantidade {
-    display: flex;
-    justify-content: space-around;
-}
-
-.carrinho-produtos-quantidade button {
-    color: var(--branco);
-    background-color: transparent;
-    border: none;
-    font-size: 1.3rem;
-    cursor: pointer;
-}
-
-.carrinho-footer {
-    display: flex;
-    flex-direction: column;
-    background-color: var(--preto-2);
-    padding: 1.3rem;
-    gap: 10px;
-
-}
-
-.total {
-    display: flex;
-    justify-content: space-between;
-    font-family: var(--fonte-titulo);
-    font-size: 1.5rem;
-    text-transform: uppercase;
-}
-
-.carrinho-botao {
-    font-family: var(--fonte-texto);
-    font-size: 1rem;
-    text-transform: uppercase;
-    background-color: var(--roxo-escuro);
-    padding: .85rem;
-    border: 1px solid var(--roxo-escuro);
-    border-radius: .2rem;
-    color: var(--branco);
-    box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.303);
-
-}
-
-.carrinho-botao:hover {
-    background-color: transparent;
-    transition: 0.3s;
-}
-
-/*
-    600PX
- */
+/* RESPONSIVIDADE - 600PX */
 
 @media screen and (max-width: 600px) {
 
-    /* BANNER */
     .banner {
         width: 100%;
     }
@@ -393,7 +255,6 @@
         object-fit: cover;
     }
 
-    /* TODOS OS PRODUTOS */
     .todos-produtos {
         padding: 50px 4%;
     }
@@ -407,7 +268,6 @@
         font-size: 30px;
     }
 
-    /* FILTROS */
     .filtros {
         gap: 8px;
         margin-bottom: 30px;
@@ -418,13 +278,11 @@
         font-size: 12px;
     }
 
-    /* GRID */
     .produtos-grid {
         grid-template-columns: repeat(2, 1fr);
         gap: 15px;
     }
 
-    /* CATEGORIAS */
     .categoria01 {
         padding-left: 14px;
         margin: 30px 0;
@@ -438,7 +296,6 @@
         font-size: 12px;
     }
 
-    /* CARDS */
     .produto-img {
         height: 230px;
     }
@@ -460,25 +317,20 @@
         margin-bottom: 15px;
     }
 
-    .produto-info a {
+    .produto-info .btn-comprar {
         padding: 9px 5px;
         font-size: 12px;
     }
 
     .produto-img img {
         height: 100%;
-
     }
-
 }
 
-/*
-   TELAS ATÉ 400PX
- */
+/* RESPONSIVIDADE - 400PX */
 
 @media screen and (max-width: 400px) {
 
-    /* PRODUTOS */
     .todos-produtos {
         padding: 40px 3%;
     }
@@ -487,7 +339,6 @@
         font-size: 26px;
     }
 
-    /* FILTROS */
     .filtros {
         gap: 6px;
     }
@@ -497,23 +348,19 @@
         font-size: 10px;
     }
 
-    /* GRID */
     .produtos-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 10px;
     }
 
-    /* CATEGORIAS */
     .categoria01 h2 {
         font-size: 22px;
     }
 
-    /* IMAGENS */
     .produto-img {
         height: 180px;
     }
 
-    /* INFORMAÇÕES */
     .produto-info {
         padding: 10px;
     }
@@ -532,7 +379,7 @@
         margin-bottom: 12px;
     }
 
-    .produto-info a {
+    .produto-info .btn-comprar {
         font-size: 10px;
         padding: 8px 3px;
     }
@@ -546,15 +393,21 @@
 
     .tamanhos {
         gap: 3px;
-
     }
 
     .card-tamanho {
         font-size: .85rem;
     }
 
-    .btn-comprar {
-        font-size: .65rem;
+    /* CONTROLE DE QUANTIDADE NO CELULAR */
+
+    .carrinho-produtos-acoes {
+        width: 105px;
+        gap: 7px;
     }
 
+    .carrinho-produtos-acoes button {
+        width: 26px;
+        height: 26px;
+    }
 }
