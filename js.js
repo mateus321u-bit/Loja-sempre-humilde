@@ -3,9 +3,12 @@ import dropdownMenu from "./js/dropdown-menu.js";
 import carrinho from "./js/carrinho.js";
 import carrinhoProdutos from "./js/carrinhoProdutos.js";
 import detalhes from "./js/produto-detalhes.js";
+import efeitoImagem from "./js/efeito-imagens.js";
 
 menuMobile()
 dropdownMenu()
 const abrirCarrinho = carrinho()
 carrinhoProdutos(abrirCarrinho)
+efeitoImagem()
 detalhes()
+

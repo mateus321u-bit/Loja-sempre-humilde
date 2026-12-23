@@ -153,6 +153,44 @@
     font-size: 11px;
 }
 
+/* EFEITO FRENTE E COSTAS */
+
+.produto-img .camiseta-frente {
+    display: block;
+    opacity: 0;
+}
+
+.produto-img .camiseta-costa {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 1;
+    transition: opacity .4s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+
+    .produto-img:hover .camiseta-costa {
+        opacity: 0;
+    }
+
+    .produto-img:hover .camiseta-frente {
+        opacity: 1;
+    }
+
+}
+
+.produto-img.mostrar-frente .camiseta-costa {
+    opacity: 0;
+}
+
+.produto-img.mostrar-frente .camiseta-frente {
+    opacity: 1;
+}
+
 /* INFORMAÇÕES DO PRODUTO */
 
 .produto-info {
@@ -325,6 +363,12 @@
     .produto-img img {
         height: 100%;
     }
+
+    .mostrar-frente {
+        opacity: 1;
+    }
+
+
 }
 
 /* RESPONSIVIDADE - 400PX */

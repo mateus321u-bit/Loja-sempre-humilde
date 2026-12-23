@@ -288,20 +288,23 @@ export default function detalhes() {
             imagem: 'img/produtos/costa/luta-vers.webp',
             categoria: 'Pop Culture'
         },
-        'escanor-v1':{
+        'escanor-v1': {
             nome: 'Camiseta escanor atr v1',
             imagem: 'img/produtos/costa/escanos- V1-costa.webp',
             categoria: 'Pop Culture'
         },
-        'escanor-v2':{
-             nome: 'Camiseta escanor atr v2',
+        'escanor-v2': {
+            nome: 'Camiseta escanor atr v2',
             imagem: 'img/produtos/costa/escanos- V1-costa.webp',
             categoria: 'Pop Culture'
         }
 
     }
 
-    const produtoSelecionado = produto[idProduto] || produto.escanor
+    const produtoSelecionado = produto[idProduto] 
+    if (!produtoSelecionado) {
+        return
+    }
 
     nomeProduto.textContent = produtoSelecionado.nome
     categoriaProduto.textContent = produtoSelecionado.categoria
