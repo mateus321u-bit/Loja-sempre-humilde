@@ -96,25 +96,25 @@ export default function detalhes() {
         },
 
         'long-v2-preta': {
-            nome: 'Camiseta Manga Longa V2 Preta',
+            nome: 'Camiseta shenlong V2 Preta',
             imagem: 'img/produtos/costa/longV2-preta-costa.webp',
             categoria: 'Dragon Ball'
         },
 
         'long-v2': {
-            nome: 'Camiseta Manga Longa V2',
+            nome: 'Camiseta shenlong V2',
             imagem: 'img/produtos/costa/longV2-costa.webp',
             categoria: 'Dragon Ball'
         },
 
         'long-v1': {
-            nome: 'Camiseta Manga Longa V1',
+            nome: 'Camiseta shenlong V1',
             imagem: 'img/produtos/costa/longV1-costa.webp',
             categoria: 'Dragon Ball'
         },
 
         'long-v1-branco': {
-            nome: 'Camiseta Manga Longa V1 Branca',
+            nome: 'Camiseta shenlong V1 Branca',
             imagem: 'img/produtos/costa/longV1-branco-costa.webp',
             categoria: 'Dragon Ball'
         },
@@ -244,7 +244,7 @@ export default function detalhes() {
         },
 
         'hello-kitty-mal': {
-            nome: 'Camiseta Hello Kitty Dark',
+            nome: 'Camiseta kuromi Dark',
             imagem: 'img/produtos/costa/helloKitty-Mal-costa.webp',
             categoria: 'Treino Fofa'
         },
