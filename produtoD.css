@@ -1,8 +1,4 @@
 
-/* =====================================
-   PÁGINA DO PRODUTO
-===================================== */
-
 .pagina-produto {
     width: 100%;
     max-width: 1220px;
@@ -22,9 +18,6 @@
     color: var(--roxo-claro);
 }
 
-/* =====================================
-   ESTRUTURA
-===================================== */
 
 .produto-detalhes {
     display: grid;
@@ -39,9 +32,6 @@
     padding: 0;
 }
 
-/* =====================================
-   IMAGEM
-===================================== */
 
 .produto-detalhes .produto-imagem {
     width: 100%;
@@ -51,18 +41,32 @@
     overflow: hidden;
 }
 
-.produto-detalhes .produto-imagem img {
+.produto-detalhes .galeria-produto {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+}
+
+.produto-detalhes .galeria-produto::-webkit-scrollbar {
+    display: none;
+}
+
+.produto-detalhes .galeria-produto img {
     display: block;
+    flex: 0 0 100%;
     width: 100%;
     height: 100%;
     object-fit: cover;
     object-position: center;
     mix-blend-mode: multiply;
+    scroll-snap-align: start;
 }
 
-/* =====================================
-   INFORMAÇÕES
-===================================== */
 
 .produto-informacoes {
     display: flex;
@@ -104,9 +108,6 @@
     margin-bottom: 22px;
 }
 
-/* =====================================
-   MODELAGEM
-===================================== */
 
 .produto-modelagem {
     margin: 10px 0 25px;
@@ -165,9 +166,7 @@
     border: 2px solid var(--roxo);
 }
 
-/* =====================================
-   TAMANHOS
-===================================== */
+
 
 .produto-informacoes .tamanhos {
     display: flex;
@@ -203,9 +202,7 @@
     color: white;
 }
 
-/* =====================================
-   BOTÃO COMPRAR
-===================================== */
+
 
 .produto-detalhes .btn-comprar {
     width: 100%;
@@ -229,9 +226,6 @@
     border-color: var(--roxo-escuro);
 }
 
-/* =====================================
-   RESPONSIVIDADE
-===================================== */
 
 @media (max-width: 900px) {
 
