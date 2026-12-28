@@ -6,11 +6,12 @@ import detalhes from "./js/produto-detalhes.js";
 import efeitoImagem from "./js/efeito-imagens.js";
 import inicioCarrosselDrop from "./js/carrossel-drop.js";
 
+inicioCarrosselDrop()
 menuMobile()
 dropdownMenu()
 const abrirCarrinho = carrinho()
 carrinhoProdutos(abrirCarrinho)
 efeitoImagem()
 detalhes()
-inicioCarrosselDrop()
+
 

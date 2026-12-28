@@ -1,46 +1,110 @@
 export default function inicioCarrosselDrop() {
-    const carrossel = document.querySelector('#carrosselDrop')
-    if (carrossel == null) {
+    const carrossel = document.querySelector('[data-carrossel]')
+    if (!carrossel) {
         return
     }
-    const slide = document.querySelectorAll('.slide-colecao')
-    const bolinhas = document.querySelector('#dropBolinhas')
-    let indice = 0
-    let intervalo
+    const trilho = carrossel.querySelector('[data-trilho]')
+    if (!trilho) {
+        return
+    }
+    const imgs = trilho.querySelectorAll('img')
+    const totalImgs = imgs.length
+    if (totalImgs === 0) {
+        return
+    }
+    const containerBolinhas = carrossel.querySelector('[data-bolinha]')
+    if (!containerBolinhas) {
+        return
+    }
+    let indiceAtual = 0
+    let inicioArrasto = 0
+    let fimArrasto = 0
+    let arrastando = false
 
-    slide.forEach((_, index) => {
-        const botao = document.createElement('button')
-        if (index === 0) {
-            botao.classList.add('ativa')
-        }
-        botao.addEventListener('click', () => {
-            mudarSlide(index)
-            clearInterval(intervalo)
-            iniciar()
+
+
+    function atualizarCarrossel() {
+        let posicao = indiceAtual * 100
+        trilho.style.transform = `translateX(${-posicao}%)`
+        let estiloBolinha = carrossel.querySelectorAll('.bolinha-carrossel')
+        estiloBolinha.forEach((bolinha, index) => {
+            if (indiceAtual === index) {
+                bolinha.classList.add('ativo')
+            } else {
+                bolinha.classList.remove('ativo')
+            }
         })
-        bolinhas.appendChild(botao)
-    })
-    const listaBolinhas = bolinhas.querySelectorAll('button')
-
-    function mudarSlide(novoIndice) {
-        slide[indice].classList.remove('ativa')
-        listaBolinhas[indice].classList.remove('ativa')
-        indice = (novoIndice + slide.length) % slide.length
-        slide[indice].classList.add('ativa')
-        listaBolinhas[indice].classList.add('ativa')
     }
+    function proximaImagem() {
+        if (arrastando) {
+            return
+        }
+        indiceAtual++
+        if (indiceAtual >= totalImgs) {
+            indiceAtual = 0
 
-    function iniciar() {
-        intervalo = setInterval(() => {
-            mudarSlide(indice + 1)
-        }, 6000);
+        }
+        atualizarCarrossel()
     }
-    carrossel.addEventListener('mouseenter', ()=>{
-        clearInterval(intervalo)
+    function imagemAnterior() {
+        indiceAtual--
+        if (indiceAtual < 0) {
+            indiceAtual = totalImgs - 1
+
+        }
+        atualizarCarrossel()
+    }
+    function iniciarIntervalo() {
+        clearInterval(intervaloCarrossel)
+        intervaloCarrossel = setInterval(proximaImagem, 4000)
+    }
+    carrossel.addEventListener('pointerdown', (event) => {
+        inicioArrasto = event.clientX
+        fimArrasto = inicioArrasto
+        carrossel.setPointerCapture(event.pointerId)
+        arrastando = true
+        clearInterval(intervaloCarrossel)
+    })
+
+    carrossel.addEventListener('pointermove', (event) => {
+        if (arrastando) {
+            fimArrasto = event.clientX
+        }
+
 
     })
-    carrossel.addEventListener('mouseleave', ()=>{
-        iniciar()
+    carrossel.addEventListener('pointerup', () => {
+        arrastando = false
+        let distanciaArrasto = fimArrasto - inicioArrasto
+        if (distanciaArrasto < -50) {
+            proximaImagem()
+        } else if (distanciaArrasto > 50) {
+            imagemAnterior()
+        }
+        iniciarIntervalo()
+
     })
-    iniciar()
+    carrossel.addEventListener('pointercancel', () => {
+        arrastando = false
+        iniciarIntervalo()
+    })
+    let intervaloCarrossel = setInterval(proximaImagem, 4000)
+
+    imgs.forEach((img, index) => {
+        const bolinha = document.createElement('button')
+        bolinha.setAttribute('data-index', index)
+
+        bolinha.addEventListener('click', () => {
+            let bolinhaAtual = Number(bolinha.getAttribute('data-index'))
+            indiceAtual = bolinhaAtual
+            atualizarCarrossel()
+            iniciarIntervalo()
+        })
+
+        bolinha.classList.add('bolinha-carrossel')
+        containerBolinhas.appendChild(bolinha)
+
+    })
+
+    atualizarCarrossel()
 }
