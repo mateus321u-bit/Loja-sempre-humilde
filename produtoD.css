@@ -1,4 +1,3 @@
-
 .pagina-produto {
     width: 100%;
     max-width: 1220px;
@@ -39,6 +38,7 @@
     background: #e5e5e5;
     border-radius: 10px;
     overflow: hidden;
+    position: relative;
 }
 
 .produto-detalhes .galeria-produto {
@@ -65,6 +65,34 @@
     object-position: center;
     mix-blend-mode: multiply;
     scroll-snap-align: start;
+}
+
+.produto-detalhes .galeria-produto.modo-zoom {
+    overflow: hidden;
+    touch-action: none;
+    scroll-snap-type: none;
+}
+
+
+
+.botao-zoom {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    z-index: 5;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background-color: var(--preto-2);
+    color: var(--branco);
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: 0.3s;
+
+}
+.botao-zoom.ativo {
+    background-color: var(--cinza);
+    border: 2px solid var(--roxo-escuro);
 }
 
 

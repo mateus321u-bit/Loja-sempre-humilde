@@ -489,7 +489,6 @@ header {
 }
 
 .carrossel-trilho img {
-
     flex: 0 0 100%;
     width: 100%;
     height: auto;
@@ -506,7 +505,7 @@ header {
 
 .drop-bolinhas {
     position: absolute;
-    bottom:60px;
+    bottom: 60px;
     left: 50%;
     transform: translateX(-50%);
 
@@ -1277,6 +1276,7 @@ footer {
         transform: translateX(45px) rotate(5deg);
     }
 
+    
     /* FAIXA */
 
     .faixa {
