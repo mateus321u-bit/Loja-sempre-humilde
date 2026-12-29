@@ -131,7 +131,6 @@
 .produto-card:hover {
     transform: translateY(-5px);
     box-shadow: 0 10px 30px #a020f033;
-    border-color: var(--roxo-claro);
 }
 
 /* ESTENDE O LINK PARA TODO O CARD */
@@ -150,7 +149,6 @@
 /* ACESSIBILIDADE */
 
 .produtos-grid .produto-card:focus-within {
-    outline: 2px solid var(--roxo-claro);
     outline-offset: 3px;
 }
 
