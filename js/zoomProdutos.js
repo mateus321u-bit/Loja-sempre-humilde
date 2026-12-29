@@ -37,6 +37,11 @@ export default function zoomProdutos() {
         imagem.addEventListener('pointercancel', () => {
             desativarZoom()
         })
+        imagem.addEventListener('contextmenu', (event) => {
+            if (modoZoom) {
+                event.preventDefault()
+            }
+        })
         function desativarZoom() {
             imagem.style.transform = `scale(1)`
             zoomAtivo = false

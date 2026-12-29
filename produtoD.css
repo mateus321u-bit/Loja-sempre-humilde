@@ -72,6 +72,12 @@
     touch-action: none;
     scroll-snap-type: none;
 }
+.galeria-produto.modo-zoom img {
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    user-select: none;
+    -webkit-user-drag: none;
+}
 
 
 

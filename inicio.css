@@ -37,7 +37,7 @@ body {
     min-height: 100vh;
     display: flex;
     flex-direction: column;
-    background: var(--preto);
+    background: #08080a;
     color: var(--branco);
     font-family: var(--fonte-texto);
     line-height: 1.6;
