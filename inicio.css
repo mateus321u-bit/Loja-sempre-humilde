@@ -112,11 +112,9 @@ header {
     margin: 0 auto;
     z-index: 100;
 
-    background: linear-gradient(
-        to bottom,
-        rgba(0, 0, 0, .8),
-        transparent
-    );
+    background: linear-gradient(to bottom,
+            rgba(0, 0, 0, .8),
+            transparent);
 
     border: none;
 }
@@ -186,7 +184,7 @@ header {
     border-color: var(--roxo-claro);
 }
 
-.carrinho:hover > svg {
+.carrinho:hover>svg {
     color: var(--roxo-claro);
 }
 
@@ -406,7 +404,7 @@ header {
     background: var(--preto);
 }
 
-.header-home + main .banner-principal {
+.header-home+main .banner-principal {
     padding-top: 120px;
 }
 
@@ -431,15 +429,11 @@ header {
     inset: 0;
     z-index: -1;
 
-    background: linear-gradient(
-        90deg,
-        rgba(0, 0, 0, .82),
-        transparent 85%
-    ), linear-gradient(
-        0deg,
-        rgba(0, 0, 0, .9),
-        transparent 80%
-    );
+    background: linear-gradient(90deg,
+            rgba(0, 0, 0, .82),
+            transparent 85%), linear-gradient(0deg,
+            rgba(0, 0, 0, .9),
+            transparent 80%);
 
     pointer-events: none;
 }
@@ -501,7 +495,7 @@ header {
     min-height: 48px;
     padding: 12px 20px;
 
-    background:transparent;
+    background: transparent;
     border: 1px solid #7e22ce;
 
     font-size: .82rem;
@@ -584,7 +578,7 @@ header {
 }
 
 .bolinha-carrossel.ativo {
-    background-color: var(--roxo);
+    background-color: var(--cinza);
     border-color: var(--roxo);
     transform: scale(1.2);
 }
@@ -628,7 +622,7 @@ header {
 /* PRODUTOS EM DESTAQUE */
 
 .destaque {
-    padding-block:50px;
+    padding-block: 50px;
 }
 
 .destaque-topo {
@@ -927,17 +921,15 @@ footer {
         gap: 0;
     }
 
-    .header-home + main .banner-principal {
+    .header-home+main .banner-principal {
         padding-top: 100px;
     }
 
     .banner-principal::after {
-        background: linear-gradient(
-            0deg,
-            rgba(0, 0, 0, .96) 0%,
-            rgba(0, 0, 0, .72) 35%,
-            rgba(0, 0, 0, .12) 80%
-        );
+        background: linear-gradient(0deg,
+                rgba(0, 0, 0, .96) 0%,
+                rgba(0, 0, 0, .72) 35%,
+                rgba(0, 0, 0, .12) 80%);
     }
 
     .banner-principal h1 {
@@ -955,10 +947,18 @@ footer {
         gap: 6px;
     }
 
-    .banner-principal .banner-b-secundario {
+    .banner-principal .banner-botao {
+        display: inline-flex;
+        align-items: center;
         justify-content: center;
-        gap: 8px;
+        width: 50%;
+        min-height: 44px;
+        padding: 10px 15px;
+        font-size: 11px;
+        gap: 15px;
+        border-radius: 3px;
     }
+
 
     .faixa {
         font-size: 1.1rem;
@@ -1112,7 +1112,7 @@ footer {
         min-width: 0;
     }
 
-    .menu-lista > li {
+    .menu-lista>li {
         width: 100%;
         min-width: 0;
         background-color: var(--preto-2);
@@ -1120,7 +1120,7 @@ footer {
         transition: background-color .2s ease;
     }
 
-    .menu-lista > li > a {
+    .menu-lista>li>a {
         display: flex;
         justify-content: space-between;
         align-items: center;
@@ -1135,7 +1135,7 @@ footer {
         overflow-wrap: anywhere;
     }
 
-    a:hover > .noneHover,
+    a:hover>.noneHover,
     .notROXO {
         color: var(--cinza);
     }
@@ -1174,17 +1174,17 @@ footer {
         -webkit-overflow-scrolling: touch;
     }
 
-    .menu ul.submenu > li {
+    .menu ul.submenu>li {
         border-bottom: 1px solid #1d1e24;
         width: 100%;
         min-width: 0;
     }
 
-    .menu ul.submenu > li:last-child {
+    .menu ul.submenu>li:last-child {
         border-bottom: none;
     }
 
-    .menu ul.submenu > li > a {
+    .menu ul.submenu>li>a {
         display: block;
         font-size: .85rem;
         padding: 15px 95px 15px 24px;
@@ -1200,15 +1200,13 @@ footer {
         position: relative;
         overflow: hidden;
 
-        background: linear-gradient(
-            to left,
-            #070709 0%,
-            #15161c 50%,
-            #070709 100%
-        );
+        background: linear-gradient(to left,
+                #070709 0%,
+                #15161c 50%,
+                #070709 100%);
     }
 
-    .menu ul.submenu > li > a:active {
+    .menu ul.submenu>li>a:active {
         background-color: rgba(147, 51, 234, .15);
         padding-left: 30px;
     }
@@ -1228,7 +1226,7 @@ footer {
             color .3s ease;
     }
 
-    a.ativo > .animacao-seta {
+    a.ativo>.animacao-seta {
         transform: rotate(90deg);
         color: var(--roxo-claro);
     }
@@ -1369,6 +1367,13 @@ footer {
         width: 38px;
         height: 38px;
     }
+
+    .banner-principal .banner-botao {
+        width: 70%;
+        padding: 8px 12px;
+        font-size: 10px;
+        gap: 10px;
+    }
 }
 
 /* RESPONSIVIDADE - 300PX */
@@ -1387,7 +1392,7 @@ footer {
         border-right: none;
     }
 
-    .menu ul.submenu > li > a {
+    .menu ul.submenu>li>a {
         padding: 15px 65px 15px 16px;
     }
 
@@ -1407,5 +1412,12 @@ footer {
 
     .colecao-camisetas.trio .p3 {
         transform: translateX(52px) rotate(6deg) scale(.85);
+    }
+
+    .banner-principal .banner-botao {
+        width: 70%;
+        padding: 8px 12px;
+        font-size: 10px;
+        gap: 10px;
     }
 }

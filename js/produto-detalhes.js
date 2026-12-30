@@ -327,13 +327,6 @@ export default function detalhes() {
             descricao: 'A versão rosa de Hello Kitty traz uma proposta divertida e delicada à coleção Treino Fofa, para combinar com seu estilo.'
         },
 
-        'hello-kitty-mal': {
-            nome: 'Camiseta kuromi Dark',
-            imagem: 'img/produtos/costa/helloKitty-Mal-costa.webp',
-            frente: 'img/produtos/frente/kuromi-preta-frente.webp',
-            categoria: 'Treino Fofa',
-            descricao: 'Inspirada em Kuromi, esta camiseta combina referências fofas e uma estética mais sombria, com a atitude da coleção Treino Fofa.'
-        },
 
         // BLACK CLOVER
 
@@ -394,7 +387,7 @@ export default function detalhes() {
             nome: 'Camiseta escanor atr v1',
             imagem: 'img/produtos/costa/escanos- V1-costa.webp',
             frente: 'img/produtos/frente/escanor-geral-frente.webp',
-            categoria: 'Pop Culture',
+            categoria: 'nanatsu',
             descricao: 'Inspirada na presença imponente de Escanor, esta camiseta V1 aproxima o universo dos animes do streetwear e celebra a autoconfiança.'
         },
 
@@ -402,9 +395,18 @@ export default function detalhes() {
             nome: 'Camiseta escanor atr v2',
             imagem: 'img/produtos/costa/escanor-v2-costa.webp',
             frente: 'img/produtos/frente/escanor-geral-frente.webp',
-            categoria: 'Pop Culture',
+            categoria: 'nanatsu',
             descricao: 'A segunda versão de Escanor apresenta outra interpretação do personagem em uma peça streetwear com referências à força e à superação.'
+        },
+        
+        pantera:{
+            nome:'pantera humilde',
+            imagem: 'img/produtos/costa/pantera.webp',
+            categoria : 'pop cultural',
+            descricao: 'A Pantera Humilde representa força, atitude e autenticidade. Com uma estampa marcante e identidade streetwear, é a escolha ideal para quem valoriza personalidade e carrega a humildade como essência, sem deixar de ser imponente.'
         }
+
+
     }
 
     const produtoSelecionado = produto[idProduto]
