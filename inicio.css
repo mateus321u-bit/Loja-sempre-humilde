@@ -496,12 +496,12 @@ header {
     display: inline-flex;
     align-items: center;
     justify-content: space-between;
-    gap: 24px;
+    gap: 10px;
 
     min-height: 48px;
     padding: 12px 20px;
 
-    background: #7e22ce;
+    background:transparent;
     border: 1px solid #7e22ce;
 
     font-size: .82rem;
@@ -516,18 +516,6 @@ header {
     border-color: #c084fc;
 }
 
-.banner-principal .banner-b-secundario {
-    background: transparent;
-    border-color: transparent;
-    padding-inline: 0;
-    text-transform: none;
-}
-
-.banner-principal .banner-b-secundario:hover {
-    background: transparent;
-    border-color: transparent;
-    text-decoration: underline;
-}
 
 .banner-principal .banner-botao:focus-visible {
     outline: 2px solid white;
@@ -609,6 +597,7 @@ header {
 
 .faixa {
     padding: 15px 0;
+    margin-bottom: 50px;
     overflow: hidden;
     background: var(--roxo);
     color: #09090b;
@@ -639,7 +628,7 @@ header {
 /* PRODUTOS EM DESTAQUE */
 
 .destaque {
-    padding-block: 82px;
+    padding-block:50px;
 }
 
 .destaque-topo {
