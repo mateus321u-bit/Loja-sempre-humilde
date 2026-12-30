@@ -53,55 +53,6 @@
 }
 
 /* ==============================
-   BARRA DE PESQUISA
-============================== */
-
-.container-pesquisa {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-
-    width: 100%;
-    max-width: 600px;
-    margin: 25px auto;
-
-    padding: 14px 20px;
-
-    background-color: var(--preto-2);
-    border: 1px solid var(--cinza-escuro);
-    border-radius: 8px;
-
-    transition: .3s;
-}
-
-.container-pesquisa svg {
-    color: var(--roxo-claro);
-    flex-shrink: 0;
-}
-
-.pesquisa-produtos {
-    width: 100%;
-    min-width: 0;
-
-    background-color: transparent;
-    border: none;
-    outline: none;
-
-    color: var(--branco);
-    font-family: var(--fonte-texto);
-    font-size: 14px;
-}
-
-.pesquisa-produtos::placeholder {
-    color: var(--cinza);
-}
-
-.container-pesquisa:focus-within {
-    border-color: var(--roxo);
-    box-shadow: 0 0 12px #9333ea30;
-}
-
-/* ==============================
    FILTROS
 ============================== */
 
@@ -439,18 +390,6 @@
         font-size: 30px;
     }
 
-    /* PESQUISA NO CELULAR */
-
-    .container-pesquisa {
-        max-width: 90%;
-        padding: 12px 15px;
-        margin: 20px auto;
-    }
-
-    .pesquisa-produtos {
-        font-size: 16px;
-    }
-
     /* FILTROS */
 
     .filtros {
@@ -532,18 +471,6 @@
         font-size: 26px;
     }
 
-    /* PESQUISA */
-
-    .container-pesquisa {
-        width: 80%;
-        gap: 8px;
-        padding: 12px;
-    }
-
-    .container-pesquisa svg {
-        width: 18px;
-        height: 18px;
-    }
 
     /* FILTROS */
 
