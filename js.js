@@ -6,6 +6,7 @@ import detalhes from "./js/produto-detalhes.js";
 import efeitoImagem from "./js/efeito-imagens.js";
 import inicioCarrosselDrop from "./js/carrossel-drop.js";
 import zoomProdutos from "./js/zoomProdutos.js";
+import filtroProdutos from "./js/filtro-produtos.js";
 
 inicioCarrosselDrop()
 menuMobile()
@@ -15,5 +16,6 @@ carrinhoProdutos(abrirCarrinho)
 efeitoImagem()
 detalhes()
 zoomProdutos()
+filtroProdutos()
 
 

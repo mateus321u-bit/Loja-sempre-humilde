@@ -394,8 +394,7 @@ header {
     display: flex;
     align-items: flex-end;
 
-    min-height: clamp(480px, 76vh, 820px);
-    min-height: clamp(480px, 76svh, 820px);
+    min-height: 100vh;
 
     padding: clamp(24px, 6vw, 100px);
     margin-bottom: 16px;
@@ -921,6 +920,11 @@ footer {
         gap: 0;
     }
 
+    .banner-principal {
+        min-height: 90vh;
+    }
+
+
     .header-home+main .banner-principal {
         padding-top: 100px;
     }
@@ -1142,6 +1146,11 @@ footer {
 
     .menu a:hover .notROXO {
         color: var(--cinza);
+    }
+
+    /* banner-video */
+    .banner-principal {
+        min-height: 90vh;
     }
 
     /* SUBMENU */

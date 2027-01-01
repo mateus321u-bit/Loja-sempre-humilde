@@ -398,12 +398,45 @@ export default function detalhes() {
             categoria: 'nanatsu',
             descricao: 'A segunda versão de Escanor apresenta outra interpretação do personagem em uma peça streetwear com referências à força e à superação.'
         },
-        
-        pantera:{
-            nome:'pantera humilde',
+
+        pantera: {
+            nome: 'pantera humilde',
             imagem: 'img/produtos/costa/pantera.webp',
-            categoria : 'pop cultural',
+            categoria: 'pop cultural',
             descricao: 'A Pantera Humilde representa força, atitude e autenticidade. Com uma estampa marcante e identidade streetwear, é a escolha ideal para quem valoriza personalidade e carrega a humildade como essência, sem deixar de ser imponente.'
+        },
+        // ARQUIVOS DO ARTISTA
+
+        ban: {
+            nome: 'Camiseta Ban',
+            imagem: 'img/produtos/arquivo-do-artista/costa/ban-preta-costa.webp',
+            frente: 'img/produtos/arquivo-do-artista/frente/ban-preta-frente.webp',
+            categoria: 'Arquivos do Artista',
+            descricao: 'Inspirada em Ban, o Pecado da Ganância de Nanatsu no Taizai, esta camiseta representa resistência, liberdade e atitude. Uma peça streetwear para quem valoriza autenticidade e personalidade.'
+        },
+
+        meliodas: {
+            nome: 'Camiseta Meliodas',
+            imagem: 'img/produtos/arquivo-do-artista/costa/meliodas-preta-costa.webp',
+            frente: 'img/produtos/arquivo-do-artista/frente/meliodas-preta-frente.webp',
+            categoria: 'Arquivos do Artista',
+            descricao: 'Inspirada em Meliodas, o capitão dos Sete Pecados Capitais, esta camiseta representa poder, determinação e superação. Uma combinação entre o universo de Nanatsu no Taizai e a identidade streetwear da Sempre Humilde.'
+        },
+
+        yugiho: {
+            nome: 'Camiseta Yu-Gi-Oh!',
+            imagem: 'img/produtos/arquivo-do-artista/costa/yugiho-preta-costa.webp',
+            frente: 'img/produtos/arquivo-do-artista/frente/yugiho-preta-frente.webp',
+            categoria: 'Arquivos do Artista',
+            descricao: 'Inspirada no universo de Yu-Gi-Oh!, esta camiseta reúne nostalgia, estratégia e personalidade. Uma homenagem aos clássicos duelos que marcaram gerações, combinando cultura anime e moda urbana.'
+        },
+
+        eletric: {
+            nome: 'Camiseta Electric',
+            imagem: 'img/produtos/arquivo-do-artista/costa/electric-preta-costa.webp',
+            frente: 'img/produtos/arquivo-do-artista/frente/electric-preta-frente.webp',
+            categoria: 'Arquivos do Artista',
+            descricao: 'A camiseta Electric transmite energia, intensidade e autenticidade. Com uma proposta streetwear cheia de atitude, é ideal para quem busca expressar sua personalidade através da moda urbana.'
         }
 
 
